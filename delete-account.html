@@ -83,7 +83,7 @@
 <body>
   <header>
     <h1>DhanLekha — Delete Account &amp; Data</h1>
-    <p>Last updated: 1 July 2026</p>
+    <p>Last updated: 2 January 2027</p>
   </header>
 
   <div class="wrap">
@@ -98,20 +98,26 @@
 
       <div class="callout">
         <strong>Fastest option:</strong> You can permanently delete your account and cloud data
-        directly inside the app — <strong>Account</strong> tab &rarr; <strong>Delete Account</strong>.
+        directly inside the app — <strong>Account</strong> &rarr; <strong>Delete Account</strong>.
         No web request is needed.
       </div>
 
       <h2 id="in-app">1. Delete from within the app</h2>
       <ol>
         <li>Open DhanLekha and sign in.</li>
-        <li>Go to the <strong>Account</strong> tab.</li>
+        <li>Tap the <strong>Account</strong> (person) icon at the top right. In older versions,
+          Account is a tab at the bottom.</li>
         <li>Tap <strong>Delete Account</strong>.</li>
-        <li>Confirm by tapping <strong>Delete</strong>.</li>
+        <li>Confirm. The app asks for your password.</li>
       </ol>
       <p class="muted">
-        If you see a &ldquo;please log in again&rdquo; message, sign out and back in, then retry.
-        Re-authentication shortly before deletion is a standard security requirement.
+        You need to be online. Forgot your password? Sign out, use &ldquo;Forgot Password?&rdquo;
+        on the login screen, then sign in and try again. If an older version asks you to log in
+        again, sign out and back in, then retry.
+      </p>
+      <p>
+        Deletion is permanent. Signing up again later, even with the same email or phone number,
+        creates a new account and does not bring back your old shared ledgers.
       </p>
 
       <h2 id="email">2. Request deletion by email</h2>
@@ -127,18 +133,23 @@
         <li>Your login credentials (email and password, via Firebase Authentication).</li>
         <li>Your profile: name, email address, and phone number.</li>
         <li>Your public look-up entry (display name and phone search keys).</li>
-        <li>Your push-notification token.</li>
+        <li>Your push-notification token, and your encrypted app-lock PIN if you set one.</li>
       </ul>
 
       <h2 id="kept">4. What is kept, and why</h2>
       <ul>
         <li><strong>Shared ledgers and split expenses</strong> that also belong to the friends or
           groups you shared them with are retained, so those other members keep their own
-          records. Once your account is deleted, these entries no longer contain your name or
-          contact details.</li>
-        <li><strong>Data stored only on your device</strong> (your personal, non-shared transaction
-          history) is removed when you uninstall the app. It is never stored on our servers, so
-          there is nothing for us to delete on the server side.</li>
+          records and balances. This includes the entries you added and your
+          <strong>name and phone number</strong> as a member of those ledgers, so the others can
+          still see who each entry belongs to. Only members of a ledger can see it.</li>
+        <li><strong>Personal data on your device</strong> (your non-shared transaction history) is
+          not on our servers, so there is nothing for us to delete. It is removed from your phone
+          when you uninstall the app.</li>
+        <li><strong>Your optional Google backup</strong> (Android only), if you turned it on, is held
+          in your own Google account, where we cannot see or delete it. Turn off &ldquo;Back up to
+          Google&rdquo; in the app&rsquo;s Settings before you uninstall, or delete the backup from
+          your Google account.</li>
       </ul>
 
       <h2 id="partial">5. Delete specific data without deleting your account</h2>
